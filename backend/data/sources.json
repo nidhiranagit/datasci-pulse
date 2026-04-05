@@ -1,0 +1,202 @@
+{
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "news"
+      ],
+      "description": "ML/AI stories and discussions from Hacker News",
+      "config": {}
+    },
+    {
+      "id": "devto",
+      "name": "Dev.to",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "news"
+      ],
+      "description": "Developer articles tagged with ML/AI/data science",
+      "config": {}
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "news",
+        "research-ideas"
+      ],
+      "description": "Posts from r/MachineLearning, r/datascience, r/deeplearning",
+      "config": {}
+    },
+    {
+      "id": "googlenews",
+      "name": "Google News",
+      "type": "rss",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "news"
+      ],
+      "description": "AI/ML news aggregated from Google News RSS",
+      "config": {}
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "type": "rss",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "news",
+        "courses"
+      ],
+      "description": "ML/AI/Data Science articles from Medium",
+      "config": {}
+    },
+    {
+      "id": "openai_forum",
+      "name": "OpenAI Forum",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "news"
+      ],
+      "description": "Community discussions from OpenAI Discourse forum",
+      "config": {}
+    },
+    {
+      "id": "msresearch",
+      "name": "Microsoft Research",
+      "type": "rss",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "news",
+        "papers"
+      ],
+      "description": "Research blog posts from Microsoft Research",
+      "config": {}
+    },
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "type": "rss",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "news"
+      ],
+      "description": "AI-focused news and tutorials from MarkTechPost",
+      "config": {}
+    },
+    {
+      "id": "github",
+      "name": "GitHub Trending",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "trending"
+      ],
+      "description": "Trending ML/AI repositories on GitHub",
+      "config": {}
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "papers",
+        "research-ideas"
+      ],
+      "description": "Latest research papers from arXiv (cs.AI, cs.LG, cs.CL, cs.CV, stat.ML)",
+      "config": {}
+    },
+    {
+      "id": "huggingface",
+      "name": "HuggingFace",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "models",
+        "datasets",
+        "trending",
+        "classification"
+      ],
+      "description": "Trending models, datasets, and spaces from HuggingFace Hub",
+      "config": {}
+    },
+    {
+      "id": "paperswithcode",
+      "name": "Papers With Code",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "papers",
+        "benchmarks",
+        "techniques",
+        "datasets"
+      ],
+      "description": "Benchmarks, methods, and datasets (via HuggingFace)",
+      "config": {}
+    },
+    {
+      "id": "semanticscholar",
+      "name": "Semantic Scholar",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "papers",
+        "researchers"
+      ],
+      "description": "Academic papers and top researcher profiles (40+ curated researchers)",
+      "config": {}
+    },
+    {
+      "id": "pypi",
+      "name": "PyPI",
+      "type": "api",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "releases"
+      ],
+      "description": "ML library releases and deprecation tracking",
+      "config": {}
+    },
+    {
+      "id": "rss",
+      "name": "RSS Feeds",
+      "type": "rss",
+      "enabled": true,
+      "builtin": true,
+      "categories": [
+        "courses"
+      ],
+      "description": "Blog posts and tutorials from TDS, fast.ai, DeepLearning.AI",
+      "config": {
+        "feeds": [
+          "https://towardsdatascience.com/feed",
+          "https://machinelearningmastery.com/feed/",
+          "https://www.fast.ai/index.xml",
+          "https://deeplearning.ai/blog/feed/"
+        ]
+      }
+    }
+  ]
+}
